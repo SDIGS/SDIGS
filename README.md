@@ -1,7 +1,12 @@
-# Diego Bertola
-**MSc Cybersecurity student · Applied cryptography & protocol security**
+# Hi, I'm Diego 👋
+
+I'm an MSc student in Cybersecurity at the University of Turin. What I enjoy most is taking a cryptographic protocol that people actually use, or are meant to use, and asking two questions: does the design really give the guarantees it promises, and does the code do what the design says?
+
+Right now that means applied cryptography, formal verification of security protocols and end-to-end encrypted (E2EE) systems. I finished my BSc in Computer Science in Turin in 2026 (110/110 cum laude) with a thesis on exactly this.
 
 <div align="left">
+  <img src="https://img.shields.io/badge/ProVerif-1F4E79?style=for-the-badge" alt="ProVerif" />
+  <img src="https://img.shields.io/badge/Verifpal-6A1B9A?style=for-the-badge" alt="Verifpal" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -12,31 +17,33 @@
 </div>
 <br>
 
-I am an MSc student in Cybersecurity at the University of Turin, working on **applied cryptography**, **formal verification of security protocols** and the security of **end-to-end encrypted (E2EE)** systems. My work connects symbolic protocol models with source-level auditing of their implementations.
+---
 
-I hold a BSc in Computer Science from the University of Turin (110/110 cum laude), with a thesis on the formal verification and security audit of an E2EE protocol.
+### 🔬 What I've been working on
+
+**[Stick Protocol: verification and analysis](https://github.com/SDIGS/stick-protocol)** · *coordinated disclosure in progress*
+
+Stick is an E2EE protocol from the Signal family, built for social networks. Unlike Signal, it keeps encrypted content available to new followers and new devices. I wanted to understand what that choice costs, so I looked at it from both ends.
+
+- **ProVerif.** I wrote 11 models, starting from the authors' Verifpal specifications and adding injective correspondences, guessing of low-entropy secrets, controlled ablations and concurrent sessions. The ablations showed that, once the long-term keys are compromised, the secrecy of the initial handshake hangs on the one-time prekey alone.
+- **Verifpal.** The five published Verifpal models no longer ran under Verifpal 1.x, so I migrated them and recorded the verdicts with 1.6.7. One of them was flawed: its signature check stopped execution before the confidentiality query was ever reached, so its reported failure said nothing about Stick. I rewrote it.
+- **The code.** I audited the implementation across Android (Java), iOS (Swift), the Django server and the TypeScript handlers, and reported what I found to the maintainer under a coordinated-disclosure window. The details stay private until it closes.
+
+The biggest lesson: a model is only as good as your reading of it. A failed query can be a deliberate control, an artefact of the tool or a real weakness, and telling them apart is most of the work.
 
 ---
 
-### 🔬 Featured Research
+### ⚔️ Breaking things, for practice
 
-**[Verification and Analysis of Stick Protocol (Signal-based E2EE)](https://github.com/SDIGS/stick-protocol)** *(Coordinated disclosure in progress)*  
-Formal verification and source-level security audit of an E2EE protocol designed for social networks (BSc thesis).
-- **Formal methods:** 11 **ProVerif** models, translated from the authors' Verifpal models and extended (injective correspondences, guessing of low-entropy secrets, controlled ablations, concurrent sessions) under a Dolev-Yao attacker. The ablations show that the forward secrecy of the initial handshake rests on the one-time prekey alone.
-- **Verifpal migration:** the five published Verifpal models, which no longer ran under Verifpal 1.x, migrated and re-run.
-- **Code audit:** cryptographic implementation reviewed across Android (Java), iOS (Swift), server (Python/Django) and client-side handlers (TypeScript). Findings reported to the maintainer under a coordinated-disclosure window; technical detail withheld until it closes.
-
----
-
-### ⚔️ Offensive Security & Cryptanalysis
-- **Applied cryptanalysis:** solving challenges on [CryptoHack (@sdigs)](https://cryptohack.org/user/sdigs/) in mathematics, symmetric ciphers and public-key cryptography.
-- **CyberChallenge.IT 2025/26:** completed Italy's national cybersecurity training programme, with a focus on cryptography and binary exploitation (pwn).
-- **Exploit scripts:** CTF-style attacks on RSA, AES and Diffie-Hellman, buffer overflows and binary reversing.
-- **Core stack:** `C`, `Python`, `x86_64 Assembly`, `Pwntools`, `GDB (pwndbg)`, `IDA`, `Burp Suite`, `Wireshark`.
+- I solve challenges on [CryptoHack](https://cryptohack.org/user/sdigs/) (@sdigs): number theory, symmetric ciphers, public-key crypto.
+- I completed the CyberChallenge.IT 2025/26 training programme, mostly on the cryptography and pwn side.
+- Along the way I've written plenty of CTF-style exploits: attacks on RSA, AES and Diffie-Hellman, buffer overflows, some binary reversing.
+- My everyday kit: `C`, `Python`, `x86_64 assembly`, `pwntools`, `GDB (pwndbg)`, `IDA`, `Burp Suite`, `Wireshark`.
 
 ---
 
-### ⚙️ Current Focus & Tooling
-- **Formal verification:** `ProVerif` now; `Tamarin Prover` next, for state-aware modelling.
-- **Learning:** game-based security proofs and lattice-based cryptography (PQC / LWE).
-- **Environment:** `Arch Linux`, customised CLI workflow (`Zsh`, `Starship`).
+### 🧭 Where I'm heading
+
+- **Formal methods:** `ProVerif` and `Verifpal` are the tools I know best; `Tamarin` is next, for protocols where state really matters.
+- **Learning:** game-based security proofs, the computational side that symbolic tools can't give you, and lattice-based cryptography (LWE).
+- **Setup:** `Arch Linux` only, with a `zsh` + `starship` terminal I probably spend too much time tweaking.
