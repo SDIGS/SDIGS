@@ -44,6 +44,7 @@ The biggest lesson: a model is only as good as your reading of it. A failed quer
 
 ### 🧭 Where I'm heading
 
-- **Formal methods:** `ProVerif` and `Verifpal` are the tools I know best; `Tamarin` is next, for protocols where state really matters.
+- **Focus:** applied cryptography and protocol security, on the systems people actually rely on.
+- **Formal methods, as a means:** `ProVerif` and `Verifpal` are the tools I know best; `Tamarin` may come later.
 - **Learning:** game-based security proofs, the computational side that symbolic tools can't give you, and lattice-based cryptography (LWE).
 - **Setup:** `Arch Linux` only, with a `zsh` + `starship` terminal I probably spend too much time tweaking.
