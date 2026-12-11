@@ -1,5 +1,5 @@
 # Diego Bertola
-**Applied Cryptography & Security Researcher**
+**MSc Cybersecurity student · Applied cryptography & protocol security**
 
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -12,30 +12,31 @@
 </div>
 <br>
 
-I am a Computer Science researcher focusing on **Provable Security**, **Formal Verification**, and **End-to-End Encryption (E2EE)** architectures. My work bridges the gap between mathematical protocol modeling and low-level source code auditing. 
+I am an MSc student in Cybersecurity at the University of Turin, working on **applied cryptography**, **formal verification of security protocols** and the security of **end-to-end encrypted (E2EE)** systems. My work connects symbolic protocol models with source-level auditing of their implementations.
 
-I hold a BSc in Computer Science from the University of Turin (110/110 cum laude), earned with a thesis on formal verification and security auditing of E2EE protocols. Currently pursuing an MSc in Cybersecurity, continuing research in Applied Cryptography and Post-Quantum protocols.
+I hold a BSc in Computer Science from the University of Turin (110/110 cum laude), with a thesis on the formal verification and security audit of an E2EE protocol.
 
 ---
 
 ### 🔬 Featured Research
 
-**[Verification and Analysis of Stick Protocol (Signal-based E2EE)](https://github.com/SDIGS/stick-protocol)** *(Under Embargo / Coordinated Disclosure)*  
-Conducted a complete formal verification and source-level audit of an E2EE protocol designed for social networks.
-- **Formal Methods:** Authored 11 models in **ProVerif** (translated and hardened from Verifpal) to test correspondence and secrecy properties under Dolev-Yao attacker models.
-- **Code Audit:** Audited the cryptographic implementations across Android (Java), iOS (Swift), and Server (Python/Django) components. Findings reported to the maintainer under a coordinated-disclosure window; technical detail withheld until the embargo lifts.
+**[Verification and Analysis of Stick Protocol (Signal-based E2EE)](https://github.com/SDIGS/stick-protocol)** *(Coordinated disclosure in progress)*  
+Formal verification and source-level security audit of an E2EE protocol designed for social networks (BSc thesis).
+- **Formal methods:** 11 **ProVerif** models, translated from the authors' Verifpal models and extended (injective correspondences, guessing of low-entropy secrets, controlled ablations, concurrent sessions) under a Dolev-Yao attacker. The ablations show that the forward secrecy of the initial handshake rests on the one-time prekey alone.
+- **Verifpal migration:** the five published Verifpal models, which no longer ran under Verifpal 1.x, migrated and re-run.
+- **Code audit:** cryptographic implementation reviewed across Android (Java), iOS (Swift), server (Python/Django) and client-side handlers (TypeScript). Findings reported to the maintainer under a coordinated-disclosure window; technical detail withheld until it closes.
 
 ---
 
 ### ⚔️ Offensive Security & Cryptanalysis
-- **Applied Cryptanalysis:** Active solver on [CryptoHack (@sdigs)](https://cryptohack.org/user/sdigs/), tackling advanced challenges in mathematics, symmetric ciphers, and public-key cryptography.
-- **CyberChallenge.IT Alumni:** Competed in Italy's premier cybersecurity training program, specializing in Cryptography and Binary Exploitation (Pwn).
-- **Exploitation Tooling:** Developed custom exploits and scripts for cryptographic attacks (RSA, AES, Diffie-Hellman), buffer overflows, and binary reversing. 
-- **Core Stack:** `C`, `Python`, `x86_64 Assembly`, `Pwntools`, `GDB (pwndbg)`, `IDA Pro`, `Burp Suite`, `Wireshark`.
+- **Applied cryptanalysis:** solving challenges on [CryptoHack (@sdigs)](https://cryptohack.org/user/sdigs/) in mathematics, symmetric ciphers and public-key cryptography.
+- **CyberChallenge.IT 2025/26:** completed Italy's national cybersecurity training programme, with a focus on cryptography and binary exploitation (pwn).
+- **Exploit scripts:** CTF-style attacks on RSA, AES and Diffie-Hellman, buffer overflows and binary reversing.
+- **Core stack:** `C`, `Python`, `x86_64 Assembly`, `Pwntools`, `GDB (pwndbg)`, `IDA`, `Burp Suite`, `Wireshark`.
 
 ---
 
 ### ⚙️ Current Focus & Tooling
-- **Formal Verification:** `ProVerif` (Current) ➔ Migrating to `Tamarin Prover` for state-aware modeling.
-- **Applied Crypto:** Game-based cryptographic proofs, Lattice-based cryptography (PQC / LWE).
-- **System Environment:** `Arch Linux` / `Ubuntu` multi-boot, heavily customized CLI workflows (`Zsh`, `Starship`).
+- **Formal verification:** `ProVerif` now; `Tamarin Prover` next, for state-aware modelling.
+- **Learning:** game-based security proofs and lattice-based cryptography (PQC / LWE).
+- **Environment:** `Arch Linux`, customised CLI workflow (`Zsh`, `Starship`).
