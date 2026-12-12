@@ -36,7 +36,7 @@ The biggest lesson: a model is only as good as your reading of it. A failed quer
 ### ⚔️ Breaking things, for practice
 
 - I solve challenges on [CryptoHack](https://cryptohack.org/user/sdigs/) (@sdigs): number theory, symmetric ciphers, public-key crypto.
-- I completed the CyberChallenge.IT 2025/26 training programme, mostly on the cryptography and pwn side, and this year I'm back as a volunteer cryptography tutor at the University of Turin.
+- I took part in CyberChallenge.IT 2026, mostly on the cryptography and pwn side, and this year I'm back as a volunteer cryptography tutor at the University of Turin.
 - Along the way I've written plenty of CTF-style exploits: attacks on RSA, AES and Diffie-Hellman, buffer overflows, some binary reversing.
 - My everyday kit: `C`, `Python`, `x86_64 assembly`, `pwntools`, `GDB (pwndbg)`, `IDA`, `Burp Suite`, `Wireshark`.
 
