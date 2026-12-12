@@ -25,7 +25,7 @@ Right now that means applied cryptography, formal verification of security proto
 
 Stick is an E2EE protocol from the Signal family, built for social networks. Unlike Signal, it keeps encrypted content available to new followers and new devices. I wanted to understand what that choice costs, so I looked at it from both ends.
 
-- **ProVerif.** I wrote 11 models, starting from the authors' Verifpal specifications and adding injective correspondences, guessing of low-entropy secrets, controlled ablations and concurrent sessions. The ablations showed that, once the long-term keys are compromised, the secrecy of the initial handshake hangs on the one-time prekey alone.
+- **ProVerif.** I wrote 11 models, starting from the authors' Verifpal specifications and adding injective correspondences, guessing of low-entropy secrets, a controlled ablation and concurrent sessions. The ablation showed that, once the long-term keys are compromised, the secrecy of the initial handshake hangs on the one-time prekey alone.
 - **Verifpal.** The five published Verifpal models no longer ran under Verifpal 1.x, so I migrated them and recorded the verdicts with 1.6.7. One of them was flawed: its signature check stopped execution before the confidentiality query was ever reached, so its reported failure said nothing about Stick. I rewrote it.
 - **The code.** I audited the implementation across Android (Java), iOS (Swift), the Django server and the TypeScript handlers, and reported what I found to the maintainer under a coordinated-disclosure window. The details stay private until it closes.
 
