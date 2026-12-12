@@ -1,8 +1,8 @@
 # Hi, I'm Diego 👋
 
-I'm an MSc student in Cybersecurity at the University of Turin. What I enjoy most is taking a cryptographic protocol that people actually use, or are meant to use, and asking two questions: does the design really give the guarantees it promises, and does the code do what the design says?
+I'm a Master's student in Cybersecurity at the University of Turin. What I enjoy most is taking a cryptographic protocol that people actually use, or are meant to use, and asking two questions: does the design really give the guarantees it promises, and does the code do what the design says?
 
-Right now that means applied cryptography, formal verification of security protocols and end-to-end encrypted (E2EE) systems. I finished my BSc in Computer Science in Turin in 2026 (110/110 cum laude) with a thesis on exactly this.
+Right now that means applied cryptography, formal verification of security protocols and end-to-end encrypted (E2EE) systems. I finished my Bachelor's degree in Computer Science in Turin in 2026 (110/110 cum laude) with a thesis on exactly this.
 
 <div align="left">
   <img src="https://img.shields.io/badge/ProVerif-1F4E79?style=for-the-badge" alt="ProVerif" />
