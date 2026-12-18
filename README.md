@@ -1,8 +1,11 @@
 # Hi, I'm Diego 👋
 
-I'm a Master's student in Cybersecurity at the University of Turin. What I enjoy most is taking a cryptographic protocol that people actually use, or are meant to use, and asking two questions: does the design really give the guarantees it promises, and does the code do what the design says?
+I'm a Master's student in Cybersecurity at the University of Turin, and I'd like to specialise in protocol security: taking a cryptographic protocol and asking whether its design gives the guarantees it promises, and whether its code does what the design says.
 
-Right now that means applied cryptography, formal verification of security protocols and end-to-end encrypted (E2EE) systems. I finished my Bachelor's degree in Computer Science in Turin in 2026 (110/110 cum laude) with a thesis on exactly this.
+- Applied cryptography and end-to-end encrypted systems
+- Formal verification with ProVerif and Verifpal
+- Source code review of real implementations
+- Cryptanalysis practice on [CryptoHack](https://cryptohack.org/user/sdigs/)
 
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -15,4 +18,3 @@ Right now that means applied cryptography, formal verification of security proto
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 </div>
-<br>
